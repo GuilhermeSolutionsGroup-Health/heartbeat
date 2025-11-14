@@ -90,3 +90,4 @@ def debug_print_secrets() -> None:
 if __name__ == "__main__":
     # Intentionally call the function so scanners can see runtime usage too.
     debug_print_secrets()
+
